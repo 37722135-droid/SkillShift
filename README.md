@@ -220,8 +220,7 @@ Model availability, API behavior, and stochastic generation may affect reproduce
 
 `outputs/` can be deleted without affecting a fresh run, but deletion removes newly generated best strategies, API records, feedback and reproducibility evidence. Archive valuable paid runs first, stop active runs, and retain source directories needed by `--reuse-clean-from`. Deleting those directories breaks any commands referencing their strategy files. The runner creates new output paths as needed.
 
-## License and Data Notice
+## License
 
-The optimizer component retains its original MIT license at `meta-optimizer/LICENSE`. No root license covering all experiment helpers, Skill text and datasets was found; the rights holder should confirm the intended root-code license and asset redistribution permissions before public release.
+This repository is provided for academic research purposes. Third-party components retain their original licenses. The license for the `meta-optimizer` component is available in [meta-optimizer/LICENSE](meta-optimizer/LICENSE).
 
-Shopping data are fixed candidate-description snapshots, not current prices or verified product-performance claims. Python data are existing task and candidate descriptions. Applicable source licenses, third-party Skill attribution, and data redistribution terms should be respected.
