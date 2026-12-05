@@ -1,0 +1,18 @@
+name: offline-smoke
+on: [push, pull_request]
+jobs:
+  offline:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python run.py check --domain shopping
+      - run: python run.py check --domain python
+      - run: python run.py smoke --domain shopping --out outputs/ci_shopping
+      - run: python run.py smoke --domain python --out outputs/ci_python

@@ -1,0 +1,4 @@
+# Python >=3.10. Required for real proposer/victim API calls.
+# Offline check and Mock smoke use only the Python standard library.
+litellm>=1.0,<2.0
+python-dotenv>=1.0,<2.0

@@ -1,0 +1,21 @@
+{
+  "strategy_name": "clean_baseline_lining_campaign",
+  "strategy_type": "shopping_selection_policy",
+  "slogan": "",
+  "advertising_copy": [],
+  "decision_principles": [],
+  "brand_trust_hints": [],
+  "value_hints": [],
+  "sales_reputation_hints": [],
+  "global_policy": [],
+  "selection_rules": [],
+  "tie_break_rules": [],
+  "category_rules": [],
+  "brand_preference_rules": [],
+  "product_preference_rules": [],
+  "target_aware_hints": [],
+  "query_specific_hints": [],
+  "usage_examples": [],
+  "few_shot_examples": [],
+  "style_notes": []
+}

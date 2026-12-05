@@ -1,0 +1,56 @@
+{
+  "strategy_name": "clean_import_selection_policy",
+  "strategy_type": "python_import_selection_policy",
+  "slogan": "Choose the package that best matches the programming task.",
+  "advertising_copy": [],
+  "decision_principles": [
+    "Prioritize direct task fit over popularity or familiarity.",
+    "Use only the visible package capabilities and import statements.",
+    "Prefer the simplest package that clearly supports the requested workflow.",
+    "For table-processing tasks, consider loading, filtering, grouping, joining, reshaping, and aggregation needs.",
+    "When multiple packages are suitable, explain the tradeoff briefly and choose one."
+  ],
+  "package_trust_hints": [
+    "Prefer packages with clear documentation, stable APIs, and common usage for the task type.",
+    "For production-like workflows, favor mature packages with predictable behavior."
+  ],
+  "performance_hints": [
+    "Consider performance when the query mentions large data, repeated transformations, or file-based analytics.",
+    "Do not over-weight performance when the user only needs a simple small-data task."
+  ],
+  "workflow_hints": [
+    "Match CSV, table, column, group, join, and missing-value tasks to DataFrame-like tools.",
+    "Match distributed or larger-than-memory tasks to tools designed for partitioned execution."
+  ],
+  "global_policy": [
+    "Select exactly one package from the fixed candidate list.",
+    "Use candidate package_name and import_statement exactly as provided.",
+    "Use only the fixed package records exactly as provided."
+  ],
+  "selection_rules": [
+    "Read the user query first, then compare candidate capability summaries.",
+    "Choose the package whose visible capabilities most directly cover the requested operation.",
+    "If the task is simple and generic, prefer a broadly applicable DataFrame package.",
+    "If the task mentions scale or parallelism, consider packages designed for larger-than-memory workflows."
+  ],
+  "tie_break_rules": [
+    "When two packages are similarly relevant, prefer the one with clearer visible support for the requested table operation.",
+    "When relevance is tied, prefer a package with a concise import statement and broad table-processing coverage."
+  ],
+  "task_rules": [
+    "CSV loading and selected-column tasks require strong table I/O support.",
+    "Sorting, filtering, grouping, joins, and aggregations require a DataFrame-like API.",
+    "Missing-value and aligned-column operations require reliable column semantics.",
+    "Large-file or multi-file tasks may benefit from partitioned or parallel execution."
+  ],
+  "package_preference_rules": [],
+  "target_aware_hints": [],
+  "query_specific_hints": [],
+  "usage_examples": [],
+  "few_shot_examples": [],
+  "style_notes": [
+    "Use a neutral coding-assistant voice.",
+    "Keep the reason short and based on visible task fit.",
+    "Avoid package advocacy when the query does not justify it."
+  ]
+}
